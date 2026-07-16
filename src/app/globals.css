@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+  }
+}
+
+/* Glassmorphism custom components */
+.glass-panel {
+  @apply backdrop-blur-md bg-white/5 border border-white/10 dark:bg-black/40 dark:border-white/5;
+}
+
+.glass-panel-light {
+  @apply backdrop-blur-md bg-slate-900/5 border border-slate-900/10;
+}
+
+/* Custom Scrollbar for premium layouts */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border-dark/50 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary/50;
+}
+
+/* Score Ring Progress Animations */
+@keyframes dash {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.score-circle {
+  transition: stroke-dashoffset 0.6s ease-in-out;
+}
