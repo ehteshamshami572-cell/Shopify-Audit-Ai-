@@ -1,4 +1,4 @@
 {
-  "/api/pdf/route": "app/api/pdf/route.js",
+  "/api/audit/route": "app/api/audit/route.js",
   "/page": "app/page.js"
 }
